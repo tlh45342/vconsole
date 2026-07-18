@@ -1,0 +1,8 @@
+services:
+  vconsole:
+    build: .
+    image: vconsole:latest
+    container_name: vconsole
+    ports:
+      - "8765:8765"
+    restart: unless-stopped
